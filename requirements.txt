@@ -1,0 +1,112 @@
+# ==========================
+# LLM Providers
+# ==========================
+google-genai
+groq
+openai
+mistralai
+openai-agents
+
+# ==========================
+# LangChain
+# ==========================
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-openai
+langchain-groq
+langchain-mistralai
+
+# ==========================
+# Vector Databases
+# ==========================
+faiss-cpu
+chromadb
+
+# ==========================
+# Embedding Models
+# ==========================
+sentence-transformers
+transformers
+torch
+
+# ==========================
+# Document Loaders
+# ==========================
+pypdf
+pymupdf
+python-docx
+python-pptx
+openpyxl
+unstructured
+beautifulsoup4
+lxml
+markdown
+
+# ==========================
+# Environment Variables
+# ==========================
+python-dotenv
+
+# ==========================
+# Tokenization
+# ==========================
+tiktoken
+
+# ==========================
+# Web Framework
+# ==========================
+fastapi
+uvicorn
+
+# ==========================
+# Streamlit
+# ==========================
+streamlit
+
+# ==========================
+# Data Processing
+# ==========================
+pandas
+numpy
+
+# ==========================
+# HTTP Requests
+# ==========================
+requests
+httpx
+
+# ==========================
+# Utilities
+# ==========================
+tqdm
+rich
+
+# ==========================
+# Validation
+# ==========================
+pydantic
+
+# ==========================
+# Jupyter
+# ==========================
+jupyter
+ipykernel
+
+# ==========================
+# Evaluation (For RAG)
+# ==========================
+datasets
+evaluate
+ragas
+
+# ==========================
+# Observability
+# ==========================
+langsmith
+
+# ==========================
+# Hugging Face
+# ==========================
+huggingface-hub
